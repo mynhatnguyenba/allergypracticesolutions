@@ -1,0 +1,1355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Allergy Practice Solutions — We help primary care, internal medicine, family medicine, and pediatric practices add allergy testing and immunotherapy services at zero upfront cost.">
+<title>Allergy Practice Solutions™ | Turnkey Allergy Programs for Primary Care</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --white: #FFFFFF;
+    --gunmetal: #2C3136;
+    --gunmetal-dark: #1A1E22;
+    --gunmetal-mid: #3D444B;
+    --gunmetal-light: #4F5760;
+    --gunmetal-muted: #6B7580;
+    --gunmetal-border: rgba(255,255,255,0.10);
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-body: 'DM Sans', system-ui, sans-serif;
+  }
+
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--gunmetal-dark);
+    color: var(--white);
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 1.7;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── NAVIGATION ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 1000;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(26,30,34,0.94);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 0.5px solid var(--gunmetal-border);
+    transition: padding 0.3s;
+  }
+
+  nav.scrolled { padding: 14px 5%; }
+
+  .nav-logo {
+    font-family: var(--font-display);
+    font-size: 20px;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    color: var(--white);
+    text-decoration: none;
+  }
+  .nav-logo span { font-weight: 600; }
+
+  .nav-links {
+    display: flex;
+    gap: 32px;
+    align-items: center;
+  }
+
+  .nav-links a {
+    color: rgba(255,255,255,0.6);
+    font-size: 12px;
+    text-decoration: none;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--white); }
+
+  .nav-cta {
+    background: var(--white) !important;
+    color: var(--gunmetal-dark) !important;
+    padding: 9px 22px;
+    border-radius: 1px;
+    font-weight: 500 !important;
+    letter-spacing: 0.06em !important;
+    transition: opacity 0.2s !important;
+  }
+  .nav-cta:hover { opacity: 0.85 !important; }
+
+  .nav-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+  }
+  .nav-toggle span {
+    display: block;
+    width: 22px;
+    height: 1.5px;
+    background: var(--white);
+    margin: 5px 0;
+    transition: all 0.3s;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 140px 5% 100px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, #1A1E22 0%, #2C3136 55%, #1A1E22 100%);
+  }
+
+  .hero-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+
+  .hero-content {
+    position: relative;
+    max-width: 760px;
+    animation: fadeUp 0.9s ease both;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero-eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.4);
+    margin-bottom: 28px;
+    animation: fadeUp 0.9s 0.1s ease both;
+  }
+
+  .hero h1 {
+    font-family: var(--font-display);
+    font-size: clamp(44px, 6.5vw, 80px);
+    font-weight: 300;
+    line-height: 1.06;
+    color: var(--white);
+    margin-bottom: 32px;
+    animation: fadeUp 0.9s 0.15s ease both;
+  }
+
+  .hero h1 strong {
+    font-weight: 600;
+    font-style: italic;
+  }
+
+  .hero-sub {
+    font-size: 16px;
+    color: rgba(255,255,255,0.58);
+    max-width: 540px;
+    margin-bottom: 52px;
+    line-height: 1.85;
+    animation: fadeUp 0.9s 0.2s ease both;
+  }
+
+  .btn-row {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    animation: fadeUp 0.9s 0.25s ease both;
+  }
+
+  .btn-primary {
+    background: var(--white);
+    color: var(--gunmetal-dark);
+    padding: 15px 36px;
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    border: none;
+    cursor: pointer;
+    border-radius: 1px;
+    text-decoration: none;
+    display: inline-block;
+    transition: opacity 0.2s;
+  }
+  .btn-primary:hover { opacity: 0.85; }
+
+  .btn-outline {
+    border: 0.5px solid rgba(255,255,255,0.3);
+    color: var(--white);
+    padding: 15px 36px;
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    background: transparent;
+    cursor: pointer;
+    border-radius: 1px;
+    text-decoration: none;
+    display: inline-block;
+    transition: border-color 0.2s, background 0.2s;
+  }
+  .btn-outline:hover {
+    border-color: rgba(255,255,255,0.65);
+    background: rgba(255,255,255,0.04);
+  }
+
+  .hero-stats {
+    position: relative;
+    margin-top: 80px;
+    display: flex;
+    gap: 56px;
+    flex-wrap: wrap;
+    border-top: 0.5px solid var(--gunmetal-border);
+    padding-top: 44px;
+    animation: fadeUp 0.9s 0.35s ease both;
+  }
+
+  .hero-stat-num {
+    font-family: var(--font-display);
+    font-size: 40px;
+    font-weight: 300;
+    color: var(--white);
+    line-height: 1;
+  }
+
+  .hero-stat-label {
+    font-size: 11px;
+    color: rgba(255,255,255,0.4);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-top: 6px;
+  }
+
+  /* ── SHARED SECTION STYLES ── */
+  section { padding: 110px 5%; }
+
+  .section-label {
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.3);
+    margin-bottom: 18px;
+  }
+
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(34px, 4.5vw, 56px);
+    font-weight: 300;
+    line-height: 1.12;
+    color: var(--white);
+    margin-bottom: 24px;
+  }
+  .section-title em { font-style: italic; font-weight: 600; }
+
+  .section-sub {
+    font-size: 15px;
+    color: rgba(255,255,255,0.5);
+    max-width: 580px;
+    line-height: 1.85;
+  }
+
+  /* ── PROBLEM ── */
+  .problem { background: var(--gunmetal-dark); }
+
+  .problem-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    margin-top: 72px;
+  }
+
+  .problem-card {
+    background: var(--gunmetal-mid);
+    padding: 44px 40px;
+    transition: background 0.25s;
+  }
+  .problem-card:hover { background: var(--gunmetal-light); }
+
+  .problem-card-num {
+    font-family: var(--font-display);
+    font-size: 52px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.10);
+    line-height: 1;
+    margin-bottom: 20px;
+  }
+
+  .problem-card h3 {
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--white);
+    margin-bottom: 12px;
+  }
+
+  .problem-card p {
+    font-size: 14px;
+    color: rgba(255,255,255,0.48);
+    line-height: 1.8;
+  }
+
+  /* ── HOW IT WORKS ── */
+  .how { background: var(--gunmetal); }
+
+  .steps {
+    margin-top: 72px;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .step {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    gap: 36px;
+    padding: 40px 0;
+    border-bottom: 0.5px solid var(--gunmetal-border);
+    align-items: start;
+    transition: background 0.2s;
+  }
+  .step:first-child { border-top: 0.5px solid var(--gunmetal-border); }
+
+  .step-num {
+    font-family: var(--font-display);
+    font-size: 44px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.12);
+    line-height: 1;
+    padding-top: 2px;
+  }
+
+  .step-content h3 {
+    font-size: 17px;
+    font-weight: 500;
+    color: var(--white);
+    margin-bottom: 10px;
+  }
+
+  .step-content p {
+    font-size: 14px;
+    color: rgba(255,255,255,0.48);
+    line-height: 1.8;
+    max-width: 620px;
+  }
+
+  /* ── WHAT'S INCLUDED ── */
+  .included { background: var(--gunmetal-dark); }
+
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+    margin-top: 72px;
+  }
+
+  .feature-card {
+    background: var(--gunmetal-mid);
+    padding: 40px 36px;
+    transition: background 0.25s;
+  }
+  .feature-card:hover { background: var(--gunmetal-light); }
+
+  .feature-icon {
+    font-size: 24px;
+    margin-bottom: 22px;
+    opacity: 0.45;
+    display: block;
+  }
+
+  .feature-card h3 {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--white);
+    margin-bottom: 12px;
+  }
+
+  .feature-card p {
+    font-size: 13px;
+    color: rgba(255,255,255,0.43);
+    line-height: 1.8;
+  }
+
+  /* ── CALCULATOR ── */
+  .calculator { background: var(--gunmetal); }
+
+  .calc-box { max-width: 640px; margin-top: 72px; }
+
+  .calc-label {
+    font-size: 14px;
+    color: rgba(255,255,255,0.5);
+    margin-bottom: 16px;
+  }
+  .calc-label strong { color: var(--white); font-weight: 500; }
+
+  input[type=range] {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 2px;
+    background: rgba(255,255,255,0.15);
+    outline: none;
+    border-radius: 1px;
+    margin-bottom: 8px;
+  }
+  input[type=range]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--white);
+    cursor: pointer;
+  }
+  input[type=range]::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: var(--white);
+    cursor: pointer;
+    border: none;
+  }
+
+  .calc-result {
+    border-top: 0.5px solid var(--gunmetal-border);
+    padding-top: 44px;
+    margin-top: 44px;
+  }
+
+  .calc-result-label {
+    font-size: 11px;
+    color: rgba(255,255,255,0.35);
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    margin-bottom: 12px;
+  }
+
+  .calc-result-num {
+    font-family: var(--font-display);
+    font-size: 64px;
+    font-weight: 300;
+    color: var(--white);
+    line-height: 1;
+    transition: all 0.3s;
+  }
+
+  .calc-note {
+    font-size: 11px;
+    color: rgba(255,255,255,0.28);
+    margin-top: 16px;
+    line-height: 1.7;
+  }
+
+  /* ── SPECIALTIES ── */
+  .specialties { background: var(--gunmetal-dark); }
+
+  .spec-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 2px;
+    margin-top: 72px;
+  }
+
+  .spec-card {
+    background: var(--gunmetal-mid);
+    padding: 32px 20px;
+    text-align: center;
+    transition: background 0.25s;
+  }
+  .spec-card:hover { background: var(--gunmetal-light); }
+
+  .spec-icon {
+    font-size: 30px;
+    display: block;
+    margin-bottom: 14px;
+    opacity: 0.45;
+  }
+
+  .spec-card p {
+    font-size: 11px;
+    font-weight: 500;
+    color: rgba(255,255,255,0.6);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .ideal-profile {
+    margin-top: 48px;
+    padding: 32px 36px;
+    background: var(--gunmetal-mid);
+    display: inline-block;
+  }
+
+  .ideal-profile p {
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+  }
+  .ideal-profile strong { color: var(--white); font-weight: 500; }
+
+  /* ── DIFFERENTIATORS ── */
+  .differentiators { background: var(--gunmetal); }
+
+  .diff-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    margin-top: 72px;
+  }
+
+  .diff-card {
+    background: var(--gunmetal-mid);
+    padding: 40px 36px;
+    display: flex;
+    gap: 24px;
+    transition: background 0.25s;
+  }
+  .diff-card:hover { background: var(--gunmetal-light); }
+
+  .diff-num {
+    font-family: var(--font-display);
+    font-size: 40px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.14);
+    flex-shrink: 0;
+    line-height: 1;
+  }
+
+  .diff-card h3 {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--white);
+    margin-bottom: 10px;
+  }
+
+  .diff-card p {
+    font-size: 13px;
+    color: rgba(255,255,255,0.43);
+    line-height: 1.8;
+  }
+
+  /* ── STATS BAR ── */
+  .stats-bar {
+    background: var(--white);
+    padding: 72px 5%;
+  }
+
+  .stats-inner {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .stat-block {
+    text-align: center;
+    padding: 28px 16px;
+    background: #F7F6F3;
+  }
+
+  .stat-big {
+    font-family: var(--font-display);
+    font-size: 52px;
+    font-weight: 300;
+    color: var(--gunmetal-dark);
+    line-height: 1;
+  }
+
+  .stat-desc {
+    font-size: 11px;
+    color: var(--gunmetal-muted);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-top: 10px;
+  }
+
+  /* ── FAQ ── */
+  .faq { background: var(--gunmetal-dark); }
+
+  .faq-list {
+    margin-top: 72px;
+    max-width: 760px;
+  }
+
+  .faq-item {
+    border-bottom: 0.5px solid var(--gunmetal-border);
+  }
+  .faq-item:first-child { border-top: 0.5px solid var(--gunmetal-border); }
+
+  .faq-question {
+    width: 100%;
+    background: none;
+    border: none;
+    color: var(--white);
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 400;
+    text-align: left;
+    padding: 24px 0;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    transition: color 0.2s;
+  }
+  .faq-question:hover { color: rgba(255,255,255,0.75); }
+
+  .faq-arrow {
+    flex-shrink: 0;
+    font-size: 18px;
+    color: rgba(255,255,255,0.3);
+    transition: transform 0.3s;
+  }
+  .faq-item.open .faq-arrow { transform: rotate(45deg); }
+
+  .faq-answer {
+    display: none;
+    padding: 0 0 28px;
+  }
+  .faq-item.open .faq-answer { display: block; }
+
+  .faq-answer p {
+    font-size: 14px;
+    color: rgba(255,255,255,0.5);
+    line-height: 1.85;
+    max-width: 640px;
+  }
+
+  /* ── CONTACT ── */
+  .contact { background: var(--gunmetal); }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 96px;
+    margin-top: 72px;
+  }
+
+  .contact-info h3 {
+    font-family: var(--font-display);
+    font-size: 24px;
+    font-weight: 300;
+    color: var(--white);
+    margin-bottom: 32px;
+  }
+
+  .contact-detail {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 24px;
+  }
+
+  .contact-detail-icon {
+    font-size: 16px;
+    color: rgba(255,255,255,0.3);
+    margin-top: 1px;
+    flex-shrink: 0;
+  }
+
+  .contact-detail-text {
+    font-size: 15px;
+    color: rgba(255,255,255,0.65);
+  }
+  .contact-detail-text strong {
+    color: rgba(255,255,255,0.4);
+    display: block;
+    font-weight: 400;
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 3px;
+  }
+
+  .contact-aside {
+    margin-top: 48px;
+    padding: 28px 32px;
+    background: var(--gunmetal-mid);
+  }
+  .contact-aside p {
+    font-size: 13px;
+    color: rgba(255,255,255,0.45);
+    line-height: 1.85;
+  }
+
+  /* FORM */
+  .form-group { margin-bottom: 22px; }
+
+  .form-group label {
+    font-size: 10px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.38);
+    display: block;
+    margin-bottom: 9px;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    width: 100%;
+    background: rgba(255,255,255,0.04);
+    border: 0.5px solid rgba(255,255,255,0.12);
+    color: var(--white);
+    padding: 13px 16px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    border-radius: 0;
+    outline: none;
+    transition: border-color 0.2s, background 0.2s;
+    -webkit-appearance: none;
+  }
+  .form-group input::placeholder,
+  .form-group textarea::placeholder { color: rgba(255,255,255,0.22); }
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    border-color: rgba(255,255,255,0.38);
+    background: rgba(255,255,255,0.06);
+  }
+  .form-group select option { background: var(--gunmetal-mid); color: var(--white); }
+  .form-group textarea { height: 110px; resize: vertical; }
+
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+  .form-submit {
+    width: 100%;
+    background: var(--white);
+    color: var(--gunmetal-dark);
+    border: none;
+    padding: 17px;
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    border-radius: 0;
+    transition: opacity 0.2s;
+    margin-top: 8px;
+  }
+  .form-submit:hover { opacity: 0.85; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--gunmetal-dark);
+    border-top: 0.5px solid var(--gunmetal-border);
+    padding: 52px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+  }
+
+  .footer-logo {
+    font-family: var(--font-display);
+    font-size: 18px;
+    font-weight: 300;
+    color: rgba(255,255,255,0.45);
+    letter-spacing: 0.04em;
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+
+  .footer-links a {
+    font-size: 11px;
+    color: rgba(255,255,255,0.28);
+    text-decoration: none;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  .footer-links a:hover { color: rgba(255,255,255,0.65); }
+
+  .footer-copy {
+    font-size: 11px;
+    color: rgba(255,255,255,0.2);
+    line-height: 1.6;
+  }
+
+  /* ── SUCCESS STATE ── */
+  .form-success {
+    display: none;
+    padding: 40px;
+    background: var(--gunmetal-mid);
+    text-align: center;
+  }
+  .form-success h3 {
+    font-family: var(--font-display);
+    font-size: 28px;
+    font-weight: 300;
+    color: var(--white);
+    margin-bottom: 12px;
+  }
+  .form-success p {
+    font-size: 14px;
+    color: rgba(255,255,255,0.5);
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .features-grid { grid-template-columns: 1fr 1fr; }
+    .spec-grid { grid-template-columns: repeat(3, 1fr); }
+    .contact-grid { grid-template-columns: 1fr; gap: 48px; }
+    .diff-grid { grid-template-columns: 1fr; }
+  }
+
+  @media (max-width: 640px) {
+    nav { padding: 16px 5%; }
+    .nav-links { display: none; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: var(--gunmetal-dark); padding: 24px 5%; border-bottom: 0.5px solid var(--gunmetal-border); gap: 20px; }
+    .nav-links.open { display: flex; }
+    .nav-toggle { display: block; }
+    .problem-grid { grid-template-columns: 1fr; }
+    .features-grid { grid-template-columns: 1fr; }
+    .spec-grid { grid-template-columns: repeat(2, 1fr); }
+    .stats-inner { grid-template-columns: 1fr 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .hero-stats { gap: 32px; }
+    footer { flex-direction: column; align-items: flex-start; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav id="main-nav">
+  <a href="#" class="nav-logo"><span>APS</span> Allergy Practice Solutions</a>
+  <div class="nav-links" id="nav-links">
+    <a href="#how">How It Works</a>
+    <a href="#included">What's Included</a>
+    <a href="#calculator">Revenue</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact" class="nav-cta">Get Started</a>
+  </div>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<div class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Allergy Practice Solutions™ &nbsp;·&nbsp; Texas-Based &nbsp;·&nbsp; AKS/OIG Compliant</div>
+    <h1>Turn Referrals<br>Into <strong>Revenue.</strong></h1>
+    <p class="hero-sub">We help primary care, internal medicine, family medicine, and pediatric practices add allergy testing and immunotherapy — zero upfront cost, zero new hires, fully managed.</p>
+    <div class="btn-row">
+      <a href="#contact" class="btn-primary">Schedule a Discovery Call</a>
+      <a href="#how" class="btn-outline">See How It Works</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="hero-stat-num">$300K+</div>
+        <div class="hero-stat-label">Annual revenue per practice</div>
+      </div>
+      <div>
+        <div class="hero-stat-num">72</div>
+        <div class="hero-stat-label">Panel allergen skin test</div>
+      </div>
+      <div>
+        <div class="hero-stat-num">30 days</div>
+        <div class="hero-stat-label">To live in your clinic</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PROBLEM -->
+<section class="problem" id="problem">
+  <div class="section-label">The Problem</div>
+  <h2 class="section-title">Your Patients Need Allergy Care.<br><em>You're Sending Them Elsewhere.</em></h2>
+  <p class="section-sub">Every referral is revenue leaving your practice. Most primary care clinics see allergy cases daily — but the complexity of launching an allergy program independently keeps that money on the table.</p>
+  <div class="problem-grid">
+    <div class="problem-card">
+      <div class="problem-card-num">01</div>
+      <h3>Lost Referral Revenue</h3>
+      <p>Every patient referred to a specialist represents $2,500–$5,000+ in annual revenue flowing out of your practice. Multiply that across your panel and the number is significant.</p>
+    </div>
+    <div class="problem-card">
+      <div class="problem-card-num">02</div>
+      <h3>Undertreated Allergy Patients</h3>
+      <p>Allergy is one of the most under-treated chronic conditions in primary care. Your established panel has these patients — they just don't know allergy care is available in-house.</p>
+    </div>
+    <div class="problem-card">
+      <div class="problem-card-num">03</div>
+      <h3>Startup Complexity</h3>
+      <p>Credentialing, serum compounding, ACS staffing, billing protocols — the barriers to launching allergy services independently are real, costly, and time-consuming.</p>
+    </div>
+    <div class="problem-card">
+      <div class="problem-card-num">04</div>
+      <h3>Compliance Uncertainty</h3>
+      <p>AKS/OIG compliance requirements create hesitation for practices exploring allergy partnerships. Without the right workflow structure, the risk feels too high.</p>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how" id="how">
+  <div class="section-label">How It Works</div>
+  <h2 class="section-title">Five Steps to a<br><em>Turnkey Allergy Practice.</em></h2>
+  <p class="section-sub">We handle every detail — from staffing to billing — so your team can stay focused on patient care.</p>
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">01</div>
+      <div class="step-content">
+        <h3>ACS Specialist Placed In Your Clinic</h3>
+        <p>A certified Allergy Certified Specialist (ACS) is placed directly in your practice. No new hires on your end. No training burden. We handle credentialing and ongoing clinical oversight — all within an AKS-compliant workflow structure.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">02</div>
+      <div class="step-content">
+        <h3>72-Panel Pain-Free Skin Testing</h3>
+        <p>Our proprietary 72-allergen panel covers the most prevalent regional allergens in your area — optimized for accurate readings, patient comfort, and maximum insurance reimbursement using CPT codes 95004 and 95028.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">03</div>
+      <div class="step-content">
+        <h3>Custom Immunotherapy Serums Compounded</h3>
+        <p>Each patient receives a personalized allergy serum based on their test results. We coordinate compounding and delivery directly to your clinic. Patients can achieve lasting allergy relief in as little as one year of treatment.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">04</div>
+      <div class="step-content">
+        <h3>Expert Allergy Billing — Handled Entirely for You</h3>
+        <p>We maximize your payer reimbursement across BCBS, UHC, Medicare, Aetna, Cigna, Ambetter, and Molina — using CPT codes 95165, 95144, 95115, and 95117. We also recommend which payers you should add to increase your reimbursement ceiling.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">05</div>
+      <div class="step-content">
+        <h3>Your Practice Earns — Every Month, Automatically</h3>
+        <p>Revenue is automatically calculated from ERA data and deposited to your practice monthly. No invoices to process. No numbers to reconcile. No surprises — just a consistent, recurring revenue stream from your existing patient base.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT'S INCLUDED -->
+<section class="included" id="included">
+  <div class="section-label">What's Included</div>
+  <h2 class="section-title">The Complete Allergy Practice,<br><em>Delivered.</em></h2>
+  <p class="section-sub">Everything your practice needs to offer allergy testing and immunotherapy — at absolutely zero upfront cost or financial risk to you.</p>
+  <div class="features-grid">
+    <div class="feature-card">
+      <span class="feature-icon">◎</span>
+      <h3>Certified ACS Specialist</h3>
+      <p>A fully credentialed Allergy Certified Specialist operates within your clinic, supervised by your physicians. We handle all placement, credentialing, and AKS-compliant workflow structure.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">◈</span>
+      <h3>72-Panel Allergen Test Kit</h3>
+      <p>All testing supplies provided. Our panel covers the full spectrum of environmental and regional allergens specific to your patient population — the most comprehensive available in primary care settings.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">◉</span>
+      <h3>Custom Immunotherapy Serums</h3>
+      <p>Patient-specific allergy serums compounded and delivered to your clinic. The treatment protocol achieves lasting results in as little as 12 months — outcomes your patients will refer others for.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">◐</span>
+      <h3>Expert Allergy Billing</h3>
+      <p>CPT-specific billing across all major payers with deep allergy expertise. We know the codes, the payer quirks, and the prior authorization workflows that maximize every claim.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">◑</span>
+      <h3>Paperless Digital Intake</h3>
+      <p>All clinical and insurance forms digitized in a tablet-based format. Medical necessity documentation, consent forms, insurance verification, and billing records — fully paperless and audit-ready.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">◒</span>
+      <h3>Practice Management Software</h3>
+      <p>Our ERPNext-powered allergy platform manages patient testing, immunotherapy, inventory, and payments — exclusively available to APS partner clinics. This is your competitive moat.</p>
+    </div>
+  </div>
+</section>
+
+<!-- REVENUE CALCULATOR -->
+<section class="calculator" id="calculator">
+  <div class="section-label">Revenue Calculator</div>
+  <h2 class="section-title">Calculate Your<br><em>Allergy Revenue Potential.</em></h2>
+  <p class="section-sub">See what adding allergy services could mean for your practice — based on national reimbursement averages.</p>
+  <div class="calc-box">
+    <div class="calc-label">New allergy patients per month: <strong id="pat-out">10</strong></div>
+    <input type="range" min="5" max="50" value="10" step="1" id="patients" oninput="calcRevenue()" aria-label="Patients per month">
+    <div class="calc-result">
+      <div class="calc-result-label">Estimated Annual Revenue</div>
+      <div class="calc-result-num" id="revenue">$300,000</div>
+    </div>
+    <div class="calc-note">Based on national average reimbursements. Actual results vary by payer mix, patient volume, and geographic market. Your practice retains a portion of revenue per the APS revenue-share agreement. Contact us for a clinic-specific projection.</div>
+  </div>
+</section>
+
+<!-- SPECIALTIES -->
+<section class="specialties" id="specialties">
+  <div class="section-label">Who We Serve</div>
+  <h2 class="section-title">Built for Busy<br><em>Multi-Provider Practices.</em></h2>
+  <p class="section-sub">APS partners with practices across six primary care specialties — wherever allergy patients are being seen and referred out.</p>
+  <div class="spec-grid">
+    <div class="spec-card">
+      <span class="spec-icon">🩺</span>
+      <p>Internal Medicine</p>
+    </div>
+    <div class="spec-card">
+      <span class="spec-icon">👨‍👩‍👧</span>
+      <p>Family Medicine</p>
+    </div>
+    <div class="spec-card">
+      <span class="spec-icon">🏥</span>
+      <p>Primary Care</p>
+    </div>
+    <div class="spec-card">
+      <span class="spec-icon">⚡</span>
+      <p>Urgent Care</p>
+    </div>
+    <div class="spec-card">
+      <span class="spec-icon">👶</span>
+      <p>Pediatrics</p>
+    </div>
+    <div class="spec-card">
+      <span class="spec-icon">👂</span>
+      <p>ENT</p>
+    </div>
+  </div>
+  <div class="ideal-profile">
+    <p><strong>Ideal partner profile:</strong> 2–10 providers · Established patient base · Currently referring allergy patients out · Located in Texas (initial market focus)</p>
+  </div>
+</section>
+
+<!-- DIFFERENTIATORS -->
+<section class="differentiators" id="why">
+  <div class="section-label">Why APS</div>
+  <h2 class="section-title">Six Reasons Practices<br><em>Choose APS.</em></h2>
+  <div class="diff-grid">
+    <div class="diff-card">
+      <div class="diff-num">01</div>
+      <div>
+        <h3>Zero Investment or Financial Risk</h3>
+        <p>No equipment costs, no staffing costs, no upfront commitment of any kind. APS operates entirely on a revenue-share model — your practice only earns when your patients do.</p>
+      </div>
+    </div>
+    <div class="diff-card">
+      <div class="diff-num">02</div>
+      <div>
+        <h3>Proven 72-Panel Protocol</h3>
+        <p>Pain-free, regionally optimized, and validated across hundreds of patients. The most comprehensive allergy panel available in primary care, purpose-built for ideal test readings.</p>
+      </div>
+    </div>
+    <div class="diff-card">
+      <div class="diff-num">03</div>
+      <div>
+        <h3>Payer-Specific Expert Billing</h3>
+        <p>We know allergy billing at a depth most billing companies don't reach. From CPT codes to payer-specific quirks — we maximize every claim and identify payers you should add.</p>
+      </div>
+    </div>
+    <div class="diff-card">
+      <div class="diff-num">04</div>
+      <div>
+        <h3>Patients Become Allergy-Free</h3>
+        <p>Our immunotherapy protocol achieves lasting allergy relief in as little as 12 months. Outcomes patients talk about — and send their family members to your practice for.</p>
+      </div>
+    </div>
+    <div class="diff-card">
+      <div class="diff-num">05</div>
+      <div>
+        <h3>Full AKS/OIG Compliance</h3>
+        <p>Every workflow is structured under Allergy Options segmentation to maintain strict Anti-Kickback Statute and OIG compliance. Your practice is protected — by design, not by hope.</p>
+      </div>
+    </div>
+    <div class="diff-card">
+      <div class="diff-num">06</div>
+      <div>
+        <h3>Exclusive Practice Software</h3>
+        <p>Partner clinics receive access to our proprietary ERPNext-powered allergy management platform — unavailable anywhere else. It keeps your program running seamlessly and retains your partnership.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat-block">
+      <div class="stat-big">72</div>
+      <div class="stat-desc">Allergens Tested</div>
+    </div>
+    <div class="stat-block">
+      <div class="stat-big">$0</div>
+      <div class="stat-desc">Upfront Cost</div>
+    </div>
+    <div class="stat-block">
+      <div class="stat-big">30</div>
+      <div class="stat-desc">Days to Launch</div>
+    </div>
+    <div class="stat-block">
+      <div class="stat-big">1 yr</div>
+      <div class="stat-desc">Patient Treatment Protocol</div>
+    </div>
+  </div>
+</div>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="section-label">Common Questions</div>
+  <h2 class="section-title">Everything You Need<br><em>to Know.</em></h2>
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Is there any cost to my practice?
+        <span class="faq-arrow">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>No. APS operates entirely on a revenue-share model. There are no equipment costs, no staffing fees, no software subscriptions, and no upfront commitments of any kind. Your practice earns when patients complete allergy testing and immunotherapy — and APS earns our share from the same reimbursements.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Do I need to hire additional staff?
+        <span class="faq-arrow">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>No. APS places a certified Allergy Certified Specialist (ACS) directly in your clinic. Your existing team does not need allergy training, and you do not need to hire, credential, or manage any additional staff. We handle all of that.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        How long does it take to get started?
+        <span class="faq-arrow">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Most practices are live and seeing allergy patients within 30 days of signing. The setup process covers ACS placement, supply delivery, software onboarding, and billing configuration. We handle the heavy lifting — your team's time investment during setup is minimal.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Which insurance payers are covered?
+        <span class="faq-arrow">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>We currently have deep billing expertise with BCBS, UHC, Medicare, Aetna, Cigna, Ambetter, and Molina. We also evaluate your current payer mix and recommend which additional payers you should credential with to maximize your allergy reimbursement potential.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        What is allergy immunotherapy and how does it work?
+        <span class="faq-arrow">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Allergy immunotherapy (IT) is a long-term treatment that desensitizes patients to the specific allergens they react to. After testing identifies their triggers, a customized serum is compounded and administered in your clinic over a build-up and maintenance phase. Most patients see significant symptom reduction within 6 months and lasting relief within 12 months — a true resolution of their condition, not just symptom management.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        Is this compliant with the Anti-Kickback Statute?
+        <span class="faq-arrow">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Yes. Every APS workflow is structured using Allergy Options workflow segmentation, which maintains strict AKS and OIG compliance. The operational design — including how the ACS specialist is placed, how billing is handled, and how revenue is distributed — is built around compliance as a foundational requirement, not an afterthought.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        How is revenue distributed to my practice?
+        <span class="faq-arrow">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Revenue is calculated automatically from ERA (Electronic Remittance Advice) data as insurance payments post. Your practice share is calculated and distributed monthly — no invoices, no manual reconciliation, and no disputes. The split is defined in your partner agreement and fully transparent.</p>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggleFaq(this)">
+        What does the practice management software do?
+        <span class="faq-arrow">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Our ERPNext-powered platform manages the full allergy program lifecycle: patient intake and consent forms, 72-panel test documentation, immunotherapy tracking, serum inventory, insurance billing, ERA-based revenue reporting, and scheduling. It is exclusively available to APS partner clinics and is what makes the program operationally seamless for your staff.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="section-label">Get Started</div>
+  <h2 class="section-title">Ready to Add Allergy<br><em>Revenue to Your Practice?</em></h2>
+  <p class="section-sub">Talk to our team and get a custom revenue projection for your clinic. No commitment required — just a conversation.</p>
+  <div class="contact-grid">
+    <div>
+      <h3>Reach Us Directly</h3>
+      <div class="contact-detail">
+        <div class="contact-detail-icon">📞</div>
+        <div class="contact-detail-text">
+          <strong>Phone</strong>
+          (972) 799-3421
+        </div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-detail-icon">✉️</div>
+        <div class="contact-detail-text">
+          <strong>Email</strong>
+          info@allergypracticesolutions.com
+        </div>
+      </div>
+      <div class="contact-detail">
+        <div class="contact-detail-icon">🌐</div>
+        <div class="contact-detail-text">
+          <strong>Website</strong>
+          allergypracticesolutions.com
+        </div>
+      </div>
+      <div class="contact-aside">
+        <p>We typically respond within one business day. For urgent inquiries, call us directly — our team is Texas-based and available during standard business hours. We'll prepare a custom revenue projection for your clinic before the call.</p>
+      </div>
+    </div>
+    <div>
+      <div id="contact-form-wrapper">
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" id="fname" placeholder="Dr. Smith">
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" id="lname" placeholder="">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Practice Name</label>
+          <input type="text" id="practice" placeholder="North Texas Family Medicine">
+        </div>
+        <div class="form-group">
+          <label>Specialty</label>
+          <select id="specialty">
+            <option value="">Select your specialty</option>
+            <option>Internal Medicine</option>
+            <option>Family Medicine</option>
+            <option>Primary Care</option>
+            <option>Urgent Care</option>
+            <option>Pediatrics</option>
+            <option>ENT</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Phone</label>
+            <input type="tel" id="phone" placeholder="(972) 555-0100">
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" id="email" placeholder="you@yourpractice.com">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>How did you hear about APS?</label>
+          <textarea id="referral" placeholder="Referral, LinkedIn, conference, colleague..."></textarea>
+        </div>
+        <button class="form-submit" onclick="submitForm()">Schedule My Discovery Call</button>
+      </div>
+      <div class="form-success" id="form-success">
+        <h3>Thank You.</h3>
+        <p>We've received your inquiry and will be in touch within one business day. If you'd prefer to reach us directly, call <strong>(972) 799-3421</strong>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Allergy Practice Solutions™</div>
+  <div class="footer-links">
+    <a href="#how">How It Works</a>
+    <a href="#included">What's Included</a>
+    <a href="#calculator">Revenue</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="footer-copy">
+    © 2025 Allergy Practice Solutions™ &nbsp;·&nbsp; AKS/OIG Compliant Operations &nbsp;·&nbsp; Texas<br>
+    <span style="opacity:0.6;">(972) 799-3421 &nbsp;·&nbsp; info@allergypracticesolutions.com</span>
+  </div>
+</footer>
+
+<script>
+  // Nav scroll effect
+  window.addEventListener('scroll', () => {
+    document.getElementById('main-nav').classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  // Mobile nav toggle
+  document.getElementById('nav-toggle').addEventListener('click', () => {
+    document.getElementById('nav-links').classList.toggle('open');
+  });
+
+  // Close mobile nav on link click
+  document.querySelectorAll('.nav-links a').forEach(a => {
+    a.addEventListener('click', () => {
+      document.getElementById('nav-links').classList.remove('open');
+    });
+  });
+
+  // Revenue calculator
+  function calcRevenue() {
+    const pts = parseInt(document.getElementById('patients').value);
+    document.getElementById('pat-out').textContent = pts;
+    const rev = pts * 30000;
+    document.getElementById('revenue').textContent = '$' + rev.toLocaleString();
+  }
+
+  // FAQ accordion
+  function toggleFaq(btn) {
+    const item = btn.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  // Form submit
+  function submitForm() {
+    const fname = document.getElementById('fname').value.trim();
+    const email = document.getElementById('email').value.trim();
+    if (!fname || !email) {
+      alert('Please provide at least your name and email address.');
+      return;
+    }
+    document.getElementById('contact-form-wrapper').style.display = 'none';
+    document.getElementById('form-success').style.display = 'block';
+    // To connect to a real backend, replace this block with a fetch() POST to your form handler
+    // e.g. Formspree: fetch('https://formspree.io/f/YOUR_ID', { method: 'POST', body: formData })
+  }
+</script>
+</body>
+</html>
